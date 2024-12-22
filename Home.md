@@ -1,2 +1,5 @@
 # What is Composaic?
-Composaic is an application framework based on plugins. Plugins are components or modules supporting extension by other plugins in a truly composable fashion (any plugin can be a child or a parent of other plugins). This abstraction makes it very easy to implement complex functionality which can be dynamically extended / modified at runtime. Just like existing plugins based systems (Visual Studio Code), we're planning to implement a Plugins Market Place - the current implementation already fully supports dynamic plugins management (you can add new plugin to the running application with immediate effect). 
+Composaic is an application framework based on plugins. Plugins are components or modules supporting extension by other plugins in a composable fashion (any plugin can be a child or a parent of other plugins) - hence the name, composaic :) 
+
+This abstraction makes it very easy to implement complex functionality which can be dynamically extended / modified at runtime. It also ideal for building reusable modules sharing them on a marketplace for other developers or end users.
+
